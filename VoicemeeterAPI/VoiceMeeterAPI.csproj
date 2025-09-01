@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+
+        <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+        <PackageId>VoicemeeterAPI</PackageId>
+        <Version>1.0.1</Version>
+        <Authors>NepuShiro</Authors>
+        <Description>A minimal Voicemeeter API wrapper.</Description>
+        <PackageLicenseExpression>MIT</PackageLicenseExpression>
+        <RepositoryUrl>https://github.com/NepuShiro/VoicemeeterAPI</RepositoryUrl>
+    </PropertyGroup>
+
+</Project>
